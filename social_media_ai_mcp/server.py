@@ -10,7 +10,7 @@ content calendar planning, and audience insights.
 
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import time
 import hashlib
